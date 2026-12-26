@@ -1,0 +1,10 @@
+.vscode/
+build/
+log/
+install/
+tmp/
+.history/
+
+__pycache__/
+*.pyc
+*.pyo

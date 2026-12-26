@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<robot name="my_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <xacro:include filename="common_properties.xacro" />
+    <xacro:include filename="arm.xacro" />
+    <xacro:include filename="gripper.xacro" />
+    <xacro:include filename="my_robot.gazebo.ros2_control.xacro" />
+
+    <joint name="gripper_base_joint" type="fixed">
+        <parent link="tool_link" />
+        <child link="gripper_base_link" />
+        <origin xyz="0 0 0" rpy="0 0 0" />
+    </joint>
+
+    <!-- 锚定根链接，防止机械臂在重力/关节反力下漂移（TF 仍视 base_link 为固定世界坐标） -->
+    <gazebo reference="base_link">
+        <kinematic>true</kinematic>
+    </gazebo>
+
+    <!-- 手指高摩擦（mu=5）：避免夹持时方块从指间滑脱 -->
+    <gazebo reference="gripper_left_finger_link">
+        <mu1>5.0</mu1>
+        <mu2>5.0</mu2>
+    </gazebo>
+    <gazebo reference="gripper_right_finger_link">
+        <mu1>5.0</mu1>
+        <mu2>5.0</mu2>
+    </gazebo>
+
+    <gazebo>
+        <plugin filename="libgazebo_ros2_control.so" name="gazebo_ros2_control">
+            <robot_param>robot_description</robot_param>
+            <robot_param_node>robot_state_publisher</robot_param_node>
+            <parameters>$(find my_robot_bringup)/config/controller_manager.yaml</parameters>
+        </plugin>
+    </gazebo>
+
+</robot>
