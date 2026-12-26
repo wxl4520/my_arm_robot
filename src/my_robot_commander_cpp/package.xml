@@ -3,9 +3,9 @@
 <package format="3">
   <name>my_robot_commander_cpp</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="ed@todo.todo">ed</maintainer>
-  <license>TODO: License declaration</license>
+  <description>C++ 控制示例代码，支持目标位姿规划、关节角度控制、笛卡尔路径规划等功能</description>
+  <maintainer email="wxl4520@users.noreply.github.com">wxl4520</maintainer>
+  <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 

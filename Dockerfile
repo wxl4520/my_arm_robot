@@ -2,7 +2,7 @@
 FROM moveit/moveit2:humble-release
 
 # 维护者信息（可选）
-LABEL maintainer="mengzumeng"
+LABEL maintainer="wxl4520"
 
 # 配置环境变量（确保 ROS 环境自动加载）
 ENV ROS_DISTRO=humble

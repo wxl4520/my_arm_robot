@@ -40,7 +40,7 @@ moveit2_ws/
 │   ├── my_robot_interfaces/      # 自定义 ROS 2 消息（PoseCommand）
 │   └── my_robot_gazebo/          # Gazebo 仿真（抓取附着插件 + 工作台世界）
 ├── docs/                         # 文档与图片资源
-│   └── image/                    # 机器人结构示意图（1.png / 2.png）
+│   └── image/                    # 机器人结构示意图（1.png）
 ├── Dockerfile                    # 基于 MoveIt2 官方镜像的容器构建文件
 ├── LICENSE                       # 开源许可证
 ├── README.md                     # 项目说明文档

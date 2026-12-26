@@ -3,9 +3,9 @@
 <package format="3">
   <name>my_robot_description</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="ed@todo.todo">ed</maintainer>
-  <license>TODO: License declaration</license>
+  <description>机器人模型定义（URDF/Xacro 格式），包含碰撞属性、可视化配置及模型展示 launch 文件</description>
+  <maintainer email="wxl4520@users.noreply.github.com">wxl4520</maintainer>
+  <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 

@@ -3,9 +3,9 @@
 <package format="3">
   <name>my_robot_bringup</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="ed@todo.todo">ed</maintainer>
-  <license>TODO: License declaration</license>
+  <description>系统整合启动包，提供一键启动机器人描述、控制器、MoveIt2 节点的 launch 文件</description>
+  <maintainer email="wxl4520@users.noreply.github.com">wxl4520</maintainer>
+  <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
