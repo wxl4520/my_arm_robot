@@ -44,8 +44,6 @@ moveit2_ws/
 ├── Dockerfile                    # 基于 MoveIt2 官方镜像的容器构建文件
 ├── LICENSE                       # 开源许可证
 ├── README.md                     # 项目说明文档
-├── README2.md                    # 项目说明文档（二次开发版）
-├── 机械臂.png                    # 机器人展示图
 └── 抓取&放置_h264.mp4            # pick-and-place 抓取演示视频
 ```
 > 注：`build/` 为 `colcon build` 生成目录，`tmp/` 等为临时文件，未在上表列出。
